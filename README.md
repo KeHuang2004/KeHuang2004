@@ -4,6 +4,21 @@
 
 I build AI systems end to end, from LLM and RAG applications to reinforcement learning for robots and computer vision.
 
+## 🎓 Education
+
+| Degree | Institution |
+| --- | --- |
+| MSc Signal Processing & Machine Learning (SPML), School of EEE — *in progress* | Nanyang Technological University (NTU), Singapore |
+| BEng Computer Science & Electrical Engineering — *dual degree* | Xi'an Jiaotong-Liverpool University (XJTLU) · University of Liverpool (UoL) |
+
+## 🔬 Research interests
+
+- **Graph learning for drug discovery** — heterogeneous knowledge graphs, relational GNNs, and condition-aware bioactivity prediction across many protein targets
+- **Multi-task & self-supervised learning** — link prediction pretraining and transfer to data-sparse tasks
+- **LLM applications & retrieval-augmented generation** — domain knowledge bases, chunking and reranking, tool-using agents
+- **Deep reinforcement learning for robotics** — multi-modal policies that combine state and vision
+- **Computer vision for scientific imaging** — self-supervised denoising and instance segmentation
+
 ## 🔭 Projects
 
 | Project | What it is | Stack |
