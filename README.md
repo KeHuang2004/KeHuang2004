@@ -1,5 +1,7 @@
 # Hi, I'm Ke Huang 👋
 
+**English** · [简体中文](README.zh.md)
+
 I build AI systems end to end, from LLM and RAG applications to reinforcement learning for robots and computer vision.
 
 ## 🔭 Projects
